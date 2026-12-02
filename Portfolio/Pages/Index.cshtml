@@ -243,7 +243,7 @@
         var culture = System.Globalization.CultureInfo.GetCultureInfo(ui.Culture);
         var byDate = gh.Days.ToDictionary(d => d.Date);
         var today = gh.Days[^1].Date;
-        var from = today.AddDays(-29);
+        var from = today.AddMonths(-3).AddDays(1);
         var start = from.AddDays(-(((int)from.DayOfWeek + 6) % 7));
         var end = today.AddDays(6 - (((int)today.DayOfWeek + 6) % 7));
         var monthTotal = gh.Days.Where(d => d.Date >= from && d.Date <= today).Sum(d => d.Count);
@@ -270,7 +270,7 @@
                                 var day = byDate.GetValueOrDefault(date);
                                 var level = inRange && day is not null ? day.Level : 0;
                                 var title = inRange ? $"{day?.Count ?? 0} · {date.ToString("d MMMM", culture)}" : null;
-                                <i class="l@(level)@(inRange ? "" : " out")@(date == today ? " today" : "")" title="@title">@date.Day</i>
+                                <i class="l@(level)@(inRange ? "" : " out")@(date == today ? " today" : "")" title="@title"></i>
                             }
                         </div>
                         <div class="gh-foot">
