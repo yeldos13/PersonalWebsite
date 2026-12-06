@@ -171,7 +171,7 @@ public static class ProfileData
                     "Курировал стажёров, участвовал в code review",
                 ],
                 ["C#", ".NET", "ASP.NET Core", "EF Core", "PostgreSQL", "MS SQL", "Redis", "Kafka", "xUnit", "Agile/Scrum"]),
-            new("Backend-разработчик", "Фриланс", "",
+            new("Fullstack-разработчик", "Фриланс", "",
                 "апр 2026 — сейчас", "",
                 "Частные заказы на C# и .NET и собственные пет-проекты.",
                 [
@@ -320,7 +320,7 @@ public static class ProfileData
                     "Supervised interns and took part in code reviews",
                 ],
                 ["C#", ".NET", "ASP.NET Core", "EF Core", "PostgreSQL", "MS SQL", "Redis", "Kafka", "xUnit", "Agile/Scrum"]),
-            new("Backend Developer", "Freelance", "",
+            new("Fullstack Developer", "Freelance", "",
                 "Apr 2026 — now", "",
                 "Private orders in C# and .NET plus my own side projects.",
                 [
@@ -469,7 +469,7 @@ public static class ProfileData
                     "Тағылымдамашыларға жетекшілік еттім, code review-ға қатыстым",
                 ],
                 ["C#", ".NET", "ASP.NET Core", "EF Core", "PostgreSQL", "MS SQL", "Redis", "Kafka", "xUnit", "Agile/Scrum"]),
-            new("Backend әзірлеуші", "Фриланс", "",
+            new("Fullstack әзірлеуші", "Фриланс", "",
                 "сәу. 2026 — қазір", "",
                 "C# және .NET бойынша жеке тапсырыстар және өз пет-жобаларым.",
                 [

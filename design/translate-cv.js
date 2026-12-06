@@ -22,7 +22,7 @@ const t = [
     ['<span>Время в пути до работы</span><b>Не имеет значения</b>', '<span>Commute time</span><b>Doesn\'t matter</b>', '<span>Жұмысқа жол уақыты</span><b>Маңызды емес</b>'],
     ['<span>Самозанятость · медкнижка</span><b>Нет · есть</b>', '<span>Self-employed · health record book</span><b>No · yes</b>', '<span>Өзін-өзі жұмыспен қамту · медкітапша</span><b>Жоқ · бар</b>'],
     ["<h2>Опыт работы — 5 лет</h2>", "<h2>Work experience — 5 years</h2>", "<h2>Жұмыс тәжірибесі — 5 жыл</h2>"],
-    ['Backend-разработчик · <span class="company">Фриланс</span>', 'Backend Developer · <span class="company">Freelance</span>', 'Backend әзірлеуші · <span class="company">Фриланс</span>'],
+    ['Fullstack-разработчик · <span class="company">Фриланс</span>', 'Fullstack Developer · <span class="company">Freelance</span>', 'Fullstack әзірлеуші · <span class="company">Фриланс</span>'],
     ["апрель 2026 — сейчас", "Apr 2026 — now", "сәу. 2026 — қазір"],
     ["Удалённо · частные заказы на C# и .NET и собственные пет-проекты (см. «Проекты»)", "Remote · private orders in C# and .NET plus my own side projects (see Projects)", "Қашықтан · C# және .NET бойынша жеке тапсырыстар және өз пет-жобаларым («Жобалар» бөлімін қараңыз)"],
     ['.NET разработчик · <span class="company">', '.NET Developer · <span class="company">', '.NET әзірлеушісі · <span class="company">'],
