@@ -173,13 +173,14 @@ public static class ProfileData
                 ["C#", ".NET", "ASP.NET Core", "EF Core", "PostgreSQL", "MS SQL", "Redis", "Kafka", "xUnit", "Agile/Scrum"]),
             new("Fullstack-разработчик", "Фриланс", "",
                 "апр 2026 — сейчас", "",
-                "Частные заказы на C# и .NET и собственные пет-проекты.",
+                "Заказы на kwork и напрямую от клиентов, плюс собственные пет-проекты.",
                 [
-                    "OrderFlow: сервис заказов на ASP.NET Core с Transactional Outbox и доставкой событий в Kafka",
-                    "PayLedger: платёжный сервис с двойной записью на Java и Spring Boot",
-                    "Platform: k3d-кластер на Helm, трейсы в Tempo, метрики в Prometheus и Grafana, нагрузочные тесты на k6",
+                    "Пайплайн данных для трейдинг-аналитики на Supabase и PostgreSQL: таблицы, загрузка данных, задачи pg_cron, алерты по ценам, архив истории во второй базе для бэктеста. Клиент стал постоянным и дал несколько заказов подряд",
+                    "Android-приложение на .NET MAUI: сборка, подписание и публикация в Google Play, push-уведомления через Firebase Cloud Messaging (серверная отправка и клиент)",
+                    "Доработки портала на ASP.NET: шаблоны SMS и WhatsApp, интеграция WhatsApp Cloud API, страница удаления данных по требованиям Meta",
+                    "Пет-проекты: OrderFlow (Transactional Outbox, Kafka), PayLedger (Java, Spring Boot, двойная запись), Platform (Kubernetes, Tempo, Prometheus, Grafana, k6)",
                 ],
-                ["C#", ".NET", "ASP.NET Core", "Kafka", "Java", "Spring Boot", "Kubernetes", "Grafana"]),
+                ["C#", ".NET", "ASP.NET Core", ".NET MAUI", "PostgreSQL", "Supabase", "Kafka", "Kubernetes"]),
         ],
         Education:
         [
@@ -322,13 +323,14 @@ public static class ProfileData
                 ["C#", ".NET", "ASP.NET Core", "EF Core", "PostgreSQL", "MS SQL", "Redis", "Kafka", "xUnit", "Agile/Scrum"]),
             new("Fullstack Developer", "Freelance", "",
                 "Apr 2026 — now", "",
-                "Private orders in C# and .NET plus my own side projects.",
+                "Orders on kwork and directly from clients, plus my own side projects.",
                 [
-                    "OrderFlow: an ASP.NET Core order service with Transactional Outbox and event delivery to Kafka",
-                    "PayLedger: a double-entry payment service in Java and Spring Boot",
-                    "Platform: a k3d cluster on Helm, traces in Tempo, metrics in Prometheus and Grafana, load tests with k6",
+                    "Data pipeline for trading analytics on Supabase and PostgreSQL: tables, data loading, pg_cron jobs, price alerts, history archive in a second database for backtesting. The client became a regular and placed several follow-up orders",
+                    "Android app on .NET MAUI: build, signing and publishing to Google Play, push notifications via Firebase Cloud Messaging (server-side sending and client)",
+                    "ASP.NET portal work: SMS and WhatsApp templates, WhatsApp Cloud API integration, a data deletion page required by Meta",
+                    "Side projects: OrderFlow (Transactional Outbox, Kafka), PayLedger (Java, Spring Boot, double-entry), Platform (Kubernetes, Tempo, Prometheus, Grafana, k6)",
                 ],
-                ["C#", ".NET", "ASP.NET Core", "Kafka", "Java", "Spring Boot", "Kubernetes", "Grafana"]),
+                ["C#", ".NET", "ASP.NET Core", ".NET MAUI", "PostgreSQL", "Supabase", "Kafka", "Kubernetes"]),
         ],
         Education:
         [
@@ -471,13 +473,14 @@ public static class ProfileData
                 ["C#", ".NET", "ASP.NET Core", "EF Core", "PostgreSQL", "MS SQL", "Redis", "Kafka", "xUnit", "Agile/Scrum"]),
             new("Fullstack әзірлеуші", "Фриланс", "",
                 "сәу. 2026 — қазір", "",
-                "C# және .NET бойынша жеке тапсырыстар және өз пет-жобаларым.",
+                "kwork-тағы және клиенттерден тікелей тапсырыстар, сондай-ақ өз пет-жобаларым.",
                 [
-                    "OrderFlow: ASP.NET Core-тағы тапсырыс сервисі, Transactional Outbox және Kafka-ға оқиғаларды жеткізу",
-                    "PayLedger: Java және Spring Boot-тағы қос жазба принципі бар төлем сервисі",
-                    "Platform: Helm-дегі k3d-кластер, Tempo-да трейстер, Prometheus пен Grafana-да метрикалар, k6-пен жүктеме тесттері",
+                    "Supabase және PostgreSQL-дегі трейдинг-аналитикаға арналған деректер пайплайны: кестелер, деректерді жүктеу, pg_cron тапсырмалары, баға алерттері, бэктестке арналған екінші базадағы тарих мұрағаты. Клиент тұрақты болып, бірнеше қосымша тапсырыс берді",
+                    ".NET MAUI-дағы Android қосымшасы: құрастыру, қол қою және Google Play-ге жариялау, Firebase Cloud Messaging арқылы push-хабарламалар (серверлік жіберу және клиент)",
+                    "ASP.NET порталын жетілдіру: SMS және WhatsApp үлгілері, WhatsApp Cloud API интеграциясы, Meta талаптары бойынша деректерді жою беті",
+                    "Пет-жобалар: OrderFlow (Transactional Outbox, Kafka), PayLedger (Java, Spring Boot, қос жазба), Platform (Kubernetes, Tempo, Prometheus, Grafana, k6)",
                 ],
-                ["C#", ".NET", "ASP.NET Core", "Kafka", "Java", "Spring Boot", "Kubernetes", "Grafana"]),
+                ["C#", ".NET", "ASP.NET Core", ".NET MAUI", "PostgreSQL", "Supabase", "Kafka", "Kubernetes"]),
         ],
         Education:
         [
